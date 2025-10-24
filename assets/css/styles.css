@@ -1,0 +1,17 @@
+
+:root { --radius: 1.25rem; }
+* { font-family: 'Cairo', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+.card { border-radius: var(--radius); }
+.btn, .badge { border-radius: calc(var(--radius) - .5rem); }
+
+.hero { background: linear-gradient(135deg, #0d6efd11 0%, #6610f211 100%); }
+.section-title { font-weight: 700; letter-spacing: .3px; }
+footer .badge { font-weight: 600; }
+
+.scroll-top { position: fixed; bottom: 24px; right: 24px; width: 44px; height: 44px; display: none; align-items: center; justify-content: center; }
+.dark-toggle { position: fixed; bottom: 24px; left: 24px; }
+
+body.dark { background-color: #0f1115; color: #e5e7eb; }
+body.dark .navbar, body.dark footer { background-color: #0b0d12 !important; }
+body.dark .card { background: #121520; border-color: #1c2333; color: #e5e7eb; }
+body.dark .form-control, body.dark .form-select { background: #0f1422; border-color: #1c2333; color: #e5e7eb; }
